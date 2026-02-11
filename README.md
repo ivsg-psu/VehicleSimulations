@@ -83,6 +83,13 @@ What this repo does NOT include would be simulations of MANY vehicles together (
       <br>
       A repo to plot a single tire with increasing complexity, in 2D and 3D forms.
     </li>
+      <li>
+      <a href="https://github.com/ivsg-psu/VehicleSimulations_VehiclePlotting_PlotVehicle">
+         VehicleSimulations_VehiclePlotting_PlotVehicle
+      </a>
+      <br>
+      A repo for plotting vehicle representations for animations and visualizations, in 2D and 3D forms.
+    </li>
     <li>
       <a href="https://github.com/ivsg-psu/VehicleSimulations_VehiclePlotting_3DVehiclePlotting/wiki">
       VehicleSimulations_VehiclePlotting_3DVehiclePlotting
